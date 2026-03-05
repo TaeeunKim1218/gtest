@@ -1,0 +1,88 @@
+@charset "utf-8";
+
+*,*:after,*:before {box-sizing:border-box;}
+body {font-size: 0.9rem; width: 402px;}
+a {text-decoration:none;color:#333;}
+
+/* 기본 굵기 (Regular) */
+@font-face {
+  font-family: 'Inter';
+  src: url('../Inter-4.1/Inter-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* 기본 굵기 (Medium) */
+@font-face {
+  font-family: 'Inter';
+  src: url('../Inter-4.1/Inter-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* 굵은 굵기 (SemiBold) */
+@font-face {
+  font-family: 'Inter';
+  src: url('../Inter-4.1/Inter-SemiBold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* 굵은 굵기 (Bold) */
+@font-face {
+  font-family: 'Inter';
+  src: url('../Inter-4.1/Inter-Bold.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+}
+
+/* 굵은 굵기 (Extra Bold) */
+@font-face {
+  font-family: 'Inter';
+  src: url('../Inter-4.1/Inter-ExtraBold.woff2') format('woff2');
+  font-weight: 1000;
+  font-style: normal;
+}
+
+
+header{display: flex; justify-content: space-between; align-items: center; padding-top: 10px;}
+.ML{margin-left: 10px;}
+.HM{border: none; background: none; margin-right: 10px; cursor: pointer;}
+
+.TB{border: 1px solid #00AAFF; background-color: #00AAFF; color: #fffffc; padding: 18.5px 10px; }
+.TB p{font-family: 'Inter'; font-size: 19px; text-align: center; font-weight: 700;}
+
+.AN{ border: 1px solid #fffffc; padding: 10px 0;}
+.AN img{transform: translate(165px,-10px);}
+.board{width:355px; border: 1px solid #FDFFD6; background-color: #FDFFD6; border-radius: 24px;margin: 0 auto; 
+        transform: translateY(-80px); padding: 20px 0; line-height: 33px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);}
+.board>div{transform: translateX(20px); display: flex;}
+
+.board>div>p{font-family: 'Inter'; font-size: 18px; font-weight: 400; color: #101010;}
+.board .bold{font-weight: 700;}
+#blue_bold{font-weight: 900; color: #2276E3;}
+#blue{color: #2276E3; font-weight: 500;}
+
+
+.NF{border:1px solid #CCE2FF; background-color: #CCE2FF;}
+.NF .title{display: flex; align-items: center;justify-content: center; transform: translate(10px, -20px);}
+.NF .title h2{font-family: 'Inter'; font-size: 27px; font-weight: 700; color: #101010; transform: translateY(26px);}
+.NF .text{display: flex; color: #fffffc; justify-content: center; transform: translateY(-22px); font-family: 'Inter';
+           font-size: 16px; font-weight: 500;}
+.NF .text .bold{font-weight: 700;}
+
+.CH{border: 1px solid #FEFFEC; background-color: #FEFFEC; padding: 75px 10px;}
+.inner{display: flex; justify-content: space-around; align-items: center;}
+.inner .text{display: flex; flex-direction: column; gap: 3px; color: #101010;}
+.inner .text p{font-family: 'Inter'; font-weight: 500; font-size: 17;}
+.inner .text h2{font-family: 'Inter'; font-weight: 700; font-size: 27px;}
+
+footer{border: 1px solid #D9D9D9; background-color: #D9D9D9;font-family: "Inter";}
+footer .content{transform: translateX(7px);}
+.footer_menu{display: flex; justify-content: space-around; padding: 10px 0 5px 0;}
+.footer_menu h3{ font-size: 17px; font-weight: 500;}
+.footer_menu>.bold{font-weight: 700;}
+footer .text{display:flex; flex-direction:column;font-weight: 500; transform: translateX(14px); gap: 1px;}
+footer .text .num{ font-size: 14px;line-height: 1.3rem;}
+footer .text .ex{font-size: 12px; line-height: 1.18rem;}
+footer .content img{transform: translateX(13px);}
